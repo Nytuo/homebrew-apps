@@ -1,8 +1,8 @@
 cask "diapason" do
-  version "0.15.3"
-  sha256 "9f9fed4cf93a23d0dd8052ead567614a5dde235afd3e4407f40a0594c426b07b"
+  version "0.16.0"
+  sha256 "e84232a384b4d3d8b89e153a77d6128b5874f4e9addb10198056e858f6a9fa1f"
 
-  url "https://github.com/Nytuo/diapason-flutter/releases/download/v0.15.3/diapason-#{version}_macos_aarch64.dmg"
+  url "https://github.com/Nytuo/diapason-flutter/releases/download/v0.16.0/diapason-#{version}_macos_aarch64.dmg"
   name "Diapason"
   desc "Local-first music player with full playback control"
   homepage "https://github.com/Nytuo/diapason-flutter"
